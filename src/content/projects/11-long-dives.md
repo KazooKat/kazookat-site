@@ -5,9 +5,10 @@ order: 1
 summary: An idle-incremental game about running a base on the ocean floor. Out on Steam.
 stats:
   - { value: "10", label: "depths and 3 layers of prestige" }
-  - { value: "50", label: "achievements" }
+  - { value: "59", label: "achievements" }
 facts:
   - Trade on a live order book, sail voyages on a map, and keep the base running while you're away with full offline progress.
+  - The Voyage Log update added 8 drift notes, a story you find one note at a time.
   - Written in Rust with egui.
 tags: [Rust, egui, Pixel art, Steam]
 links:
